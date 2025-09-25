@@ -10,6 +10,8 @@ namespace gg
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("haha cute!!!");
+            Console.ReadLine();
         }
     }
 }
