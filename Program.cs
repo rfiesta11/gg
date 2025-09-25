@@ -22,6 +22,8 @@ namespace gg
             for (; ; ) { }
             Console.WriteLine("sarap");
             Console.ReadLine();
+            Console.WriteLine("handsome");
+            Console.ReadLine();
         }
     }
 }
