@@ -15,6 +15,9 @@ namespace gg
 
             Console.WriteLine("i love you sir");
             Console.ReadLine();
+
+            Console.WriteLine("ogip");
+            Console.ReadLine();
         }
     }
 }
