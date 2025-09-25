@@ -12,6 +12,9 @@ namespace gg
         {
             Console.WriteLine("haha cute!!!");
             Console.ReadLine();
+
+            Console.WriteLine("i love you sir");
+            Console.ReadLine();
         }
     }
 }
