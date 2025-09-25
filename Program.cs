@@ -20,6 +20,8 @@ namespace gg
             Console.ReadLine();
 
             for (; ; ) { }
+            Console.WriteLine("sarap");
+            Console.ReadLine();
         }
     }
 }
